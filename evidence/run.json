@@ -1,0 +1,17 @@
+{
+  "browser_packages": {
+    "NumPy": "2.4.6",
+    "pandas": "3.0.2",
+    "SciPy": "1.18.0"
+  },
+  "seconds": {
+    "Pages title": 0.0786392000009073,
+    "Pages inputs ready": 5.47747199999867,
+    "Pages Analyze to results": 0.08880510000017239,
+    "Pages navigation to results": 5.580784199999471,
+    "Streamlit title": 2.670748000004096,
+    "Streamlit inputs ready": 2.6754785000011907,
+    "Streamlit Analyze to results": 0.10193450000224402,
+    "Streamlit navigation to results": 2.777416099997936
+  }
+}
